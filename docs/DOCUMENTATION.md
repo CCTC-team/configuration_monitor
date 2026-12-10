@@ -32,7 +32,7 @@ The module has been tested with:
 ## File Structure
 
 ```
-configuration_monitor_v1.1.1/
+configuration_monitor_v1.1.2/
 ├── ConfigurationMonitorModule.php   # Main module class with hooks
 ├── config.json                      # Module configuration
 ├── GetDbData.php                    # Database query helper class
